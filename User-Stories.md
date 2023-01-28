@@ -1,5 +1,3 @@
-# User Stories
-
 https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/12<br/>
 #12 [ Sprint 3 ]<br/>
 @jesseythach
