@@ -43,6 +43,11 @@ https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/4<br/>
 @jesseythach
 @HoangMinhKhoiPham
 
+https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/15<br/>
+#15 [ Sprint 2 ]<br/>
+@jesseythach
+@HoangMinhKhoiPham
+
 https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/3<br/>
 #3 [ Sprint 2 ]<br/>
 @jesseythach
