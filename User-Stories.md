@@ -1,54 +1,32 @@
-https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/12<br/>
-#12 [ Sprint 3 ]<br/>
-@jesseythach
-@HoangMinhKhoiPham
+## [#12](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/12)
+As an admin, I want to be able to see and delete any job offer so that I can manage all job offers.<br/><br/>
 
-https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/11<br/>
-#11 [ Sprint 3 ]<br/>
-@jesseythach
-@HoangMinhKhoiPham
+## [#11](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/11)
+As an admin, I want to be able to see and delete any user so that I can manage all users.<br/><br/>
 
-https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/10<br/>
-#10 [ Sprint 3 ]<br/>
-@jesseythach
-@anhtuann
+## [#10](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/10)
+As an employer, I want to be able to receive notifications about new candidates so that I can view them.<br/><br/>
 
-https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/9<br/>
-#9 [ Sprint 3 ]<br/>
-@Mika24boss
-@anhtuann
+## [#9](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/9)
+As an employer, I want to be able to accept/reject candidates so that I can schedule interviews.<br/><br/>
 
-https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/8<br/>
-#8 [ Sprint 3 ]<br/>
-@Mika24boss
-@anhtuann
+## [#8](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/8)
+As an employer, I want to be able to create new job offers so that students can apply.<br/><br/>
 
-https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/7<br/>
-#7 [ Sprint 3 ]<br/>
-@Mika24boss
-@anhtuann
+## [#7](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/7)
+As an employer, I want to be able to edit my job offers so that I can keep them up to date.<br/><br/>
 
-https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/6<br/>
-#6 [ Sprint 2 ]<br/>
-@jesseythach
-@HoangMinhKhoiPham
+## [#6](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/6)
+As a student, I want to be able to receive notifications so that I know about upcoming interviews.<br/><br/>
 
-https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/5<br/>
-#5 [ Sprint 2 ]<br/>
-@Mika24boss
-@anhtuann
+## [#5](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/5)
+As a student, I want to be able to view all job offers so that I can apply to them.<br/><br/>
 
-https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/4<br/>
-#4 [ Sprint 2 ]<br/>
-@jesseythach
-@HoangMinhKhoiPham
+## [#4](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/4)
+As a student, I want to be able to upload files so that I can upload my CV to my profile.<br/><br/>
 
-https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/15<br/>
-#15 [ Sprint 2 ]<br/>
-@jesseythach
-@HoangMinhKhoiPham
+## [#15](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/15)
+As a user, I want to be able to sign up with a username and password so that I can create a new account.<br/><br/>
 
-https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/3<br/>
-#3 [ Sprint 2 ]<br/>
-@jesseythach
-@HoangMinhKhoiPham
+## [#3](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/3)
+As a user, I want to be able to sign in with a username and password so that I can access my profile.<br/><br/>
