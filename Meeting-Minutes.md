@@ -3,4 +3,7 @@
 [SOEN 341 - 2023_01_28 - Meeting Minute.docx](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/files/10528408/SOEN.341.-.2023_01_28.-.Meeting.Minute.docx)
 
 ## Sprint 2
-[SOEN 341 - 2023_02_11 - Meeting Minute.pdf](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/files/10714718/SOEN.341.-.2023_02_11.-.Meeting.Minute.pdf)
+[SOEN 341 - 2023_02_11 - Meeting Minute.pdf](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/files/10714718/SOEN.341.-.2023_02_11.-.Meeting.Minute.pdf) <br/>
+[SOEN 341 - 2023_02_21 - Meeting Minute.pdf](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/files/10856114/SOEN.341.-.2023_02_21.-.Meeting.Minute.pdf)
+
+
