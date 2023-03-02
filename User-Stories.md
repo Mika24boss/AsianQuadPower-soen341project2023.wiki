@@ -51,7 +51,7 @@ As a user, I want to be able to sign up with a username and password so that I c
 ## [#3](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/3)
 As a user, I want to be able to sign in with a username and password so that I can access my profile.<br/>
 <b>3 points</b>: Have to encrypt the information, then check if it matches with a user in the backend. Have to remember if the user is logged in throughout the pages.<br/>
-<b>Risk</b>: Brute force attack, very low probability. Intruders could gain access to restricted web pages.<br/><br/>
+<b>Risk</b>: Brute force attack, very low probability. Intruders could gain access to restricted web pages.<br/><br/><br/>
 
 <b>Countermeasures</b>:
 - When signing up, minimum password requirements, and verify that student emails are associated with an educational institution, and that employer emails are authorized.
