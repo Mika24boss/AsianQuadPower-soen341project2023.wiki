@@ -1,17 +1,17 @@
 ## [#12](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/12)
 As an admin, I want to be able to see and delete any job offer so that I can manage all job offers.<br/>
 <b>3 points</b>: Have to request and display all job offers from the database, and have to implement the deletion of any offer. Frontend is already done from #5, so little effort for the UI.<br/>
-<b>Risk</b>: <br/><br/>
+<b>Risk</b>: Similar to #5, too many job postings can create lag for weaker computers. Low probability. The webpage could freeze which would be very unpleasant for the admin.<br/><br/>
 
 ## [#11](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/11)
 As an admin, I want to be able to see and delete any user so that I can manage all users.<br/>
 <b>5 points</b>: Have to request and display all users from the database and have to implement the deletion of any user. The page design and format are different from the rest, so it will take more effort.<br/>
-<b>Risk</b>: <br/><br/>
+<b>Risk</b>: Too many users can create lag for weaker computers. Medium probability. The webpage could freeze which would be very unpleasant for the admin.<br/><br/>
 
 ## [#10](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/10)
 As an employer, I want to be able to receive notifications about new candidates so that I can view them.<br/>
 <b>6 points</b>: Have to implement attributes in the database to know who are the new candidates and to be able to discard notifications. Have to build scalable UI so the page looks fine with a lot of notifications.<br/>
-<b>Risk</b>: This isn't good on a large scale with hundreds of applicants; loading so many notifications will lag the website for users with weak computers. Very low probability at our scale.<br/><br/>
+<b>Risk</b>: This isn't good on a large scale with hundreds of applicants; loading so many notifications will lag the website for users with weak computers. Very low probability at our scale. The webpage could freeze or could get flooded with a huge amount of notifications which would be very unpleasant for the user.<br/><br/>
 
 ## [#9](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/9)
 As an employer, I want to be able to accept/reject candidates so that I can schedule interviews.<br/>
