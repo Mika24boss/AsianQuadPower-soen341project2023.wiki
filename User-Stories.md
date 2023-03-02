@@ -11,7 +11,7 @@ As an admin, I want to be able to see and delete any user so that I can manage a
 ## [#10](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/10)
 As an employer, I want to be able to receive notifications about new candidates so that I can view them.<br/>
 <b>6 points</b>: Have to implement attributes in the database to know who are the new candidates and to be able to discard notifications. Have to build scalable UI so the page looks fine with a lot of notifications.<br/>
-<b>Risk</b>: <br/><br/>
+<b>Risk</b>: This isn't good on a large scale with hundreds of applicants; loading so many notifications will lag the website for users with weak computers. Very low probability at our scale.<br/><br/>
 
 ## [#9](https://github.com/Mika24boss/AsianQuadPower-soen341project2023/issues/9)
 As an employer, I want to be able to accept/reject candidates so that I can schedule interviews.<br/>
