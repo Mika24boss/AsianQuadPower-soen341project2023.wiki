@@ -58,9 +58,3 @@ As a user, I want to be able to sign in with a username and password so that I c
 - When signing up, minimum password requirements, and verify that student emails are associated with an educational institution, and that employer emails are authorized.
 - Check uploaded files and posted links with an anti-virus.
 - Load only a few job postings on the webpage at a time.
-
-##
-### Extra features:
-- Search for job offers
-- Employers can deactivate job offers
-- Minimum requirements for passwords
